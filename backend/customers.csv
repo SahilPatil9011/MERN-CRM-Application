@@ -1,0 +1,21 @@
+customer_id,customer_name,email,phone,city,lead_source,status,created_date,assigned_to,deal_value
+1001,Rahul Sharma,rahul.sharma@gmail.com,9876543210,Mumbai,Website,New Lead,2026-11-20,Aarav Mehta,25000
+1002,Priya Patel,priya.patel@gmail.com,9876543211,Pune,Referral,Active,2026-11-18,Neha Shah,42000
+1003,Amit Verma,amit.verma@gmail.com,9876543212,Nashik,Social Media,Contacted,2026-11-22,Aarav Mehta,18000
+1004,Sneha Desai,sneha.desai@gmail.com,9876543213,Thane,Website,Converted,2026-11-15,Rohan Kulkarni,55000
+1005,Karan Singh,karan.singh@gmail.com,9876543214,Mumbai,Advertisement,New Lead,2026-11-25,Neha Shah,30000
+1006,Pooja Nair,pooja.nair@gmail.com,9876543215,Panvel,Referral,Active,2026-11-12,Rohan Kulkarni,37500
+1007,Vikas Gupta,vikas.gupta@gmail.com,9876543216,Nagpur,Website,Lost,2026-11-10,Aarav Mehta,12000
+1008,Ananya Rao,ananya.rao@gmail.com,9876543217,Pune,Social Media,Contacted,2026-11-26,Neha Shah,22000
+1009,Sahil Joshi,sahil.joshi@gmail.com,9876543218,Mumbai,Referral,Converted,2026-11-08,Rohan Kulkarni,60000
+1010,Meera Iyer,meera.iyer@gmail.com,9876543219,Aurangabad,Advertisement,New Lead,2026-11-27,Aarav Mehta,19500
+1011,Aditya More,aditya.more@gmail.com,9876543220,Thane,Website,Active,2026-11-19,Neha Shah,33000
+1012,Isha Kulkarni,isha.kulkarni@gmail.com,9876543221,Pune,Social Media,Contacted,2026-11-24,Rohan Kulkarni,27500
+1013,Nikhil Jain,nikhil.jain@gmail.com,9876543222,Mumbai,Advertisement,Lost,2026-11-06,Aarav Mehta,15000
+1014,Riya Shah,riya.shah@gmail.com,9876543223,Navi Mumbai,Referral,Converted,2026-11-14,Neha Shah,48000
+1015,Omkar Patil,omkar.patil@gmail.com,9876543224,Kolhapur,Website,New Lead,2026-11-28,Rohan Kulkarni,21000
+1016,Tanvi Joshi,tanvi.joshi@gmail.com,9876543225,Mumbai,Social Media,Active,2026-11-16,Aarav Mehta,39000
+1017,Manish Kumar,manish.kumar@gmail.com,9876543226,Pune,Advertisement,Contacted,2026-11-21,Neha Shah,16000
+1018,Kavya Menon,kavya.menon@gmail.com,9876543227,Nashik,Referral,Converted,2026-11-09,Rohan Kulkarni,52000
+1019,Dev Malhotra,dev.malhotra@gmail.com,9876543228,Nagpur,Website,New Lead,2026-11-29,Aarav Mehta,24000
+1020,Ayesha Khan,ayesha.khan@gmail.com,9876543229,Mumbai,Social Media,Active,2026-11-23,Neha Shah,44500
